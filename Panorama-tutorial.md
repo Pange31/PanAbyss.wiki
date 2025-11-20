@@ -104,6 +104,6 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 
 - Once the pangenome has been loaded, select the annotation file "ARS-UCD1.2_chr6.gff3" (A)
 - Select the associated genome in the list : ARS_UCD12_0 (B)
-- Click on "Load" button (C) and wait for the confirmation message (it will take several minutes)
+- Click on "Load" button (C) and wait for the confirmation message (it will take several minutes, about 2 minutes with an ssd)
 
 
