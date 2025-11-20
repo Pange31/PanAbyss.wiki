@@ -1,5 +1,3 @@
-# Panorama tutorial
-
 This tutorial explains how to install Panorama and load a test pangenome (Cattle chromosome 6) with annotations.  
 It is adapted for Linux systems.
 
