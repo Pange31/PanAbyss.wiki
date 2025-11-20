@@ -81,7 +81,7 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 
 ---
 
-## Prepare Data
+## Load pangenome
 
 - Return to the working directory:
   ```shell 
@@ -96,9 +96,12 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 - Go to the "DB management" page and enter the following information:
   - Docker container name: choose a name, e.g., `tuto_cattle_chr6` (A)
   - Select the GFA file `6.pggb.gfa` (B) and enter `6` in the corresponding input field (C)
-  - Click the "Create new DB" button (D) and then on the confirmation button (E). Then wait for the confirmation message (this may take several minutes)
+  - Click the "Create new DB" button (D) and then on the confirmation button (E). Then wait for the confirmation message (this may take several minutes, about 5 to 10 minutes with an ssd and according to your ressources).
 
 <img width="600" height="400" alt="create_db" src="https://github.com/user-attachments/assets/a32cfd0f-4388-46ee-86fa-58d3d8ef6b52" />
 
+## Load annotations
+
+- Once the pangenome has been loaded, select the annotation file 
 
 
