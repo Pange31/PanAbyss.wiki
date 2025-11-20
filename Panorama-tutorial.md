@@ -96,4 +96,9 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 - Go to the "DB management" page and enter the following information:
   - Docker container name: choose a name, e.g., `tuto_cattle_chr6` (A)
   - Select the GFA file `6.pggb.gfa` (B) and enter `6` in the corresponding input field (C)
-  - Click the "Create new DB" button (D) and wait for the confirmation message (this may take several minutes)
+  - Click the "Create new DB" button (D) and then on the confirmation button (E). Then wait for the confirmation message (this may take several minutes)
+
+<img width="1914" height="822" alt="create_db" src="https://github.com/user-attachments/assets/a32cfd0f-4388-46ee-86fa-58d3d8ef6b52" />
+
+
+
