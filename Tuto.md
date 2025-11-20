@@ -1,4 +1,4 @@
-# Panorama Installation and Test Pangenome (Cattle Chromosome 6)
+# Panorama tutorial
 
 This tutorial explains how to install Panorama and load a test pangenome (Cattle chromosome 6) with annotations.  
 It is adapted for Linux systems.
@@ -13,11 +13,15 @@ Ensure the following before starting:
 
 - Minimum 20 GB of RAM.
 - Docker is installed and your user can run it:
-  # docker run hello-world
+  ```shell
+  docker run hello-world
+  ```
   If the container runs correctly, you can proceed. Otherwise, follow the Docker installation procedure for your OS.
 - Conda is installed:
   
-  ```shell conda --version```
+  ```shell 
+  conda --version
+  ```
   If the command is not found, install Conda according to your OS instructions.
 - Available disk space of approximately 1 GB (SSD highly recommended).
 
@@ -28,7 +32,11 @@ Ensure the following before starting:
 - For testing, Panorama will be installed in the working directory: `~/work/project/panorama/tuto`.
 - In this directory, download the latest Panorama release:
  ```shell 
-  wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest | grep "browser_download_url" | grep -i ".zip" | cut -d '"' -f 4 | xargs wget -O latest.zip
+wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
+  | grep "browser_download_url" \
+  | grep -i ".zip" \
+  | cut -d '"' -f 4 \
+  | xargs wget -O latest.zip
  ```
 - Unzip the downloaded file:
    ```shell 
@@ -45,28 +53,46 @@ Ensure the following before starting:
 
 - Navigate to the working directory (e.g., `~/work/project/panorama/tuto`).
 - Go to the GFA data directory:
-  # cd data/gfa
+  ```shell 
+  cd data/gfa 
+  ```
 - Download the chromosome 6 pangenome:
-  # wget https://zenodo.org/records/15097551/files/6.pggb.gfa.gz
+  ```shell 
+  wget https://zenodo.org/records/15097551/files/6.pggb.gfa.gz 
+  ```
 - Decompress the file:
-  # gzip -d 6.pggb.gfa.gz
+  ```shell 
+  gzip -d 6.pggb.gfa.gz 
+  ```
 - Move to the annotations directory:
-  # cd ../annotations
+  ```shell 
+  cd ../annotations 
+  ```
 - Download the annotation file:
-  # wget https://ftp.ensembl.org/pub/release-110/gff3/bos_taurus/Bos_taurus.ARS-UCD1.2.110.gff3.gz
+  ```shell 
+  wget https://ftp.ensembl.org/pub/release-110/gff3/bos_taurus/Bos_taurus.ARS-UCD1.2.110.gff3.gz 
+  ```
 - Decompress the annotation file:
-  # gzip -d Bos_taurus.ARS-UCD1.2.110.gff3.gz
+  ```shell 
+  gzip -d Bos_taurus.ARS-UCD1.2.110.gff3.gz 
+  ```
 - Keep only chromosome 6 annotations:
-  # grep -P "^6\t" Bos_taurus.ARS-UCD1.2.110.gff3 > ARS-UCD1.2_chr6.gff3
+  ```shell 
+  grep -P "^6\t" Bos_taurus.ARS-UCD1.2.110.gff3 > ARS-UCD1.2_chr6.gff3 
+  ```
 
 ---
 
 ## Prepare Data
 
 - Return to the working directory:
-  # cd ../..
+  ```shell 
+  cd ../.. 
+  ```
 - Launch the application:
-  # ./launch.sh
+  ```shell 
+  ./launch.sh 
+  ```
   This will install dependencies and may take a few minutes.
 - Once the dependencies are installed and the application is running, open your browser at: [http://localhost:8050/](http://localhost:8050/)
 - Go to the "DB management" page and enter the following information:
