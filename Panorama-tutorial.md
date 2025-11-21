@@ -125,7 +125,7 @@ In this pangenome we know that 4 individuals share a common phenotype (depigment
 
 The tools will find 2 regions :
 * The first region has the following properties :
-   - The region start on chromosome 6 at the 70,099,514 position and end at the 70,118,570 position. These position are defined on the *ARS_UCD12_0* inidvidual
+   - The region start on chromosome 6 at the 70,099,514 position and end at the 70,118,570 position. These position are defined on the *ARS_UCD12_0* individual
    - This region contains nodes shared exclusively by our four individuals : shared deleted nodes size is 0 (D). 
    - The size of all nodes shared by the 4 individuals is 20,546 bp (B). 
    - The region size is 20615 bp (A) : this is slightly larger than the shared size due to the SNPs that are not shared by all four individuals across the region.
