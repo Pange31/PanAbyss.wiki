@@ -25,6 +25,9 @@ The following section describe the different functionalities:
 
 ## Shared region discovery
 
+This page allow to explore the pangenome to find region of interest.
+
+
 --- 
 
 ## Visualization
