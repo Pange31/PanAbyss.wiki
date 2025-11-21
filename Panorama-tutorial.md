@@ -98,7 +98,8 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
   - Select the GFA file `6.pggb.gfa` (B) and enter `6` in the corresponding input field (C)
   - Click the "Create new DB" button (D) and then on the confirmation button (E). Then wait for the confirmation message (this may take several minutes, about 5 to 10 minutes with an ssd and according to your ressources).
 
-<img width="600" height="400" alt="create_db" src="https://github.com/user-attachments/assets/a32cfd0f-4388-46ee-86fa-58d3d8ef6b52" />
+<img width="1147" height="851" alt="tuto_create_db" src="https://github.com/user-attachments/assets/6f3e580f-2af0-4c44-8767-935ddd7aa40f" />
+
 
 ---
 
