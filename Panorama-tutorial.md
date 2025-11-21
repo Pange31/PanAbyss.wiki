@@ -102,8 +102,8 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 
 ## Load annotations
 
-- Once the pangenome has been loaded, select the annotation file "ARS-UCD1.2_chr6.gtf" (A)
-- Select the associated genome in the list : ARS_UCD12_0 (B)
+- Once the pangenome has been loaded, select the annotation file *ARS-UCD1.2_chr6.gtf* (A)
+- Select the associated genome in the list : *ARS_UCD12_0*(B)
 - Click on "Load" button (C) and wait for the confirmation message (it will take several minutes, about 2 minutes with an ssd)
 
 <img width="906" height="509" alt="tuto_load_annotations" src="https://github.com/user-attachments/assets/fd8a6eaa-093f-4f9b-abcf-401b69751c12" />
@@ -113,20 +113,64 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 
 In this pangenome we know that 4 individuals share a common phenotype (depigmentation in white-headed cattle phenotype), we will try to explore the pangenome to detect shared regions that could be responsible for this phenotype.
 * Select the Shared regions discovery tab
-* Select the 4 individuals with the phenotype : ARS_UCD12_0, SIM_1_1, SIM_2_1, SIM_3_1 (A)
-* Choose the reference haplotype (this is used to define the coordinate in the results) : ARS_UCD12_0 (B)
+* Select the 4 individuals with the phenotype : *ARS_UCD12_0*, *SIM_1_1*, *SIM_2_1*, *SIM_3_1* (A)
+* Choose the reference haplotype (this is used to define the coordinate in the results) : *ARS_UCD12_0* (B)
 * Click on the "Find shared regions" button (C)
 * Note : we are not using the other parameters because, in this simple example, we are already familiar with the phenotype-individual associations. In cases where the associations are unclear, it is possible to adjust search to be more flexible (allowing non-selected individuals, accepting nodes where not all selected individuals are present, etc.) 
 
 <img width="1285" height="707" alt="tuto_search_regions" src="https://github.com/user-attachments/assets/93042a75-7419-4253-9071-c14e8b6bf173" />
 
-The tools will find 2 regions : 
+The tools will find 2 regions :
 * The first region has the following properties :
+   - The region start on chromosome 6 at the 70,099,514 position and end at the 70,118,570 position. These position are defined on the *ARS_UCD12_0* inidvidual
    - This region contains nodes shared exclusively by our four individuals : shared deleted nodes size is 0 (D). 
-   - The size of all nodes shared by the 4 individuals is 20546 bp (B). 
+   - The size of all nodes shared by the 4 individuals is 20,546 bp (B). 
    - The region size is 20615 bp (A) : this is slightly larger than the shared size due to the SNPs that are not shared by all four individuals across the region.
-   - The region is 
-* The second region is a deleted region
+   - The region is 46,563 bp upstream of the *KIT* gene and 144,898 bp downstream of the *U6* gene.
+   - There is no annotation within the region.
+* The second region is a deleted region because there is no *shared size* value and only *shared deleted nodes size* value.
+
+* Note : by clicking on the *region size* cells that will display the sequence of the region.
+
+<img width="1362" height="708" alt="results_search" src="https://github.com/user-attachments/assets/77111462-8388-4868-bcdc-a817ff260712" />
+
+
+## Region display
+
+* We want to visualize the first region : select this region in the first column (E), this will go directly to the home page and display the selected region.
+* To get a little larger region click on the *zoom out 2000 bp* (A) : this will displayed the core pangenome before and after the region.
+* Description of graph elements:
+   - The nodes are colored from blue (pangenome-specific nodes) to red (core genome nodes).
+   - Square nodes are repeated nodes.
+   - The edge direction is fixed by the selected *Reference haplotype* and if this haplotype is not present on node then it is determined by the majority of individuals passing through this node.
+   - Dashed edge means that the two nodes are distant for at least one individual and that there are missing nodes between these two nodes for these individuals.
+* By clicking on a node or an edge it display the information associated.
+* Let's color the shared path between our four individuals, there is two options:
+   - Color to each individual : select a specific color four each of the four individual and click on *Update graph* button.
+   - Or color the shared path : select *Search shared paths* (B), this will displayed another selected panel. Select the four individuals  and click on *Update graph* button.
+* SNP visualization : by default the nodes minimum size if set to 10 bp, reduce it to zéro to display all nodes (C). The display will be less clear but will allow all the variations in the region to be visualized.
+
+<img width="1917" height="871" alt="display_region" src="https://github.com/user-attachments/assets/a88c1b26-09da-452c-9526-aa86549e6d72" />
+
+## Computes proximities tree
+
+* Select the *Phylogenetic* tab
+* Compute the local tree : this will generate a tree for the region visualized. Just click on the *Plot tree of the selected region* button (A). It is possible to save it by clicking on the "Save tree" (B) => the tree will be save into the *export/phylo/tree.nwk* file (in the working directory). We can check that our four individuals are very close.
+* Compute the tree on the whole pangenome : click on the ** button (C).
+
+<img width="1922" height="876" alt="tuto_phylo" src="https://github.com/user-attachments/assets/dca40c57-5d03-43f6-befb-bff9e68667a1" />
+
+## Computes the sequences
+
+To get the sequences of each individuals in the vbisualized region, follow these step:
+* Select the *Sequences* tab
+* Click on the ** button (A) : it will display a table with sequences associated to each individuals for the current visualized region.
+
+
+<img width="1917" height="822" alt="tuto_sequences" src="https://github.com/user-attachments/assets/7efaf824-f5fc-4604-a723-cc3eb7b53c14" />
+
+
+
 
 
 
