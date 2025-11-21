@@ -1,4 +1,4 @@
-## Panorama overview
+# Panorama
 
 Panorama is a tool designed to explore and visualize pangenome.
 
@@ -6,9 +6,33 @@ To do that it modelizes the pangenome into a neo4j database and uses a set of Py
 
 The following section describe the different functionalities:
 
+* Installation
 * Database management
 * Shared region discovery
 * Visualization
 * Phylogentic tools
 * Sequences
 
+--- 
+
+## Installation
+
+--- 
+
+## Database management
+
+--- 
+
+## Shared region discovery
+
+--- 
+
+## Visualization
+
+--- 
+
+## Phylogentic tools
+
+--- 
+
+## Sequences
