@@ -68,15 +68,15 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
   ```
 - Download the annotation file:
   ```shell 
-  wget https://ftp.ensembl.org/pub/release-110/gff3/bos_taurus/Bos_taurus.ARS-UCD1.2.110.gff3.gz 
+  wget https://ftp.ensembl.org/pub/release-110/gtf/bos_taurus/Bos_taurus.ARS-UCD1.2.110.gtf.gz
   ```
 - Decompress the annotation file:
   ```shell 
-  gzip -d Bos_taurus.ARS-UCD1.2.110.gff3.gz 
+  gzip -d Bos_taurus.ARS-UCD1.2.110.gtf.gz 
   ```
 - Keep only chromosome 6 annotations:
   ```shell 
-  grep -P "^6\t" Bos_taurus.ARS-UCD1.2.110.gff3 > ARS-UCD1.2_chr6.gff3 
+  grep -P "^6\t" Bos_taurus.ARS-UCD1.2.110.gtf > ARS-UCD1.2_chr6.gtf 
   ```
 
 ---
@@ -102,8 +102,31 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 
 ## Load annotations
 
-- Once the pangenome has been loaded, select the annotation file "ARS-UCD1.2_chr6.gff3" (A)
+- Once the pangenome has been loaded, select the annotation file "ARS-UCD1.2_chr6.gtf" (A)
 - Select the associated genome in the list : ARS_UCD12_0 (B)
 - Click on "Load" button (C) and wait for the confirmation message (it will take several minutes, about 2 minutes with an ssd)
+
+<img width="906" height="509" alt="tuto_load_annotations" src="https://github.com/user-attachments/assets/fd8a6eaa-093f-4f9b-abcf-401b69751c12" />
+
+
+## Region discovery
+
+In this pangenome we know that 4 individuals share a common phenotype (depigmentation in white-headed cattle phenotype), we will try to explore the pangenome to detect shared regions that could be responsible for this phenotype.
+* Select the Shared regions discovery tab
+* Select the 4 individuals with the phenotype : ARS_UCD12_0, SIM_1_1, SIM_2_1, SIM_3_1 (A)
+* Choose the reference haplotype (this is used to define the coordinate in the results) : ARS_UCD12_0 (B)
+* Click on the "Find shared regions" button (C)
+* Note : we are not using the other parameters because, in this simple example, we are already familiar with the phenotype-individual associations. In cases where the associations are unclear, it is possible to adjust search to be more flexible (allowing non-selected individuals, accepting nodes where not all selected individuals are present, etc.) 
+
+<img width="1285" height="707" alt="tuto_search_regions" src="https://github.com/user-attachments/assets/93042a75-7419-4253-9071-c14e8b6bf173" />
+
+The tools will find 2 regions : 
+* The first region has the following properties :
+   - This region contains nodes shared exclusively by our four individuals : shared deleted nodes size is 0 (D). 
+   - The size of all nodes shared by the 4 individuals is 20546 bp (B). 
+   - The region size is 20615 bp (A) : this is slightly larger than the shared size due to the SNPs that are not shared by all four individuals across the region.
+   - The region is 
+* The second region is a deleted region
+
 
 
