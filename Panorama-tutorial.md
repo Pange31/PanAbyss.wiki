@@ -100,6 +100,8 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 
 <img width="600" height="400" alt="create_db" src="https://github.com/user-attachments/assets/a32cfd0f-4388-46ee-86fa-58d3d8ef6b52" />
 
+---
+
 ## Load annotations
 
 - Once the pangenome has been loaded, select the annotation file *ARS-UCD1.2_chr6.gtf* (A)
@@ -108,6 +110,7 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 
 <img width="906" height="509" alt="tuto_load_annotations" src="https://github.com/user-attachments/assets/fd8a6eaa-093f-4f9b-abcf-401b69751c12" />
 
+---
 
 ## Region discovery
 
@@ -134,6 +137,7 @@ The tools will find 2 regions :
 
 <img width="1362" height="708" alt="results_search" src="https://github.com/user-attachments/assets/77111462-8388-4868-bcdc-a817ff260712" />
 
+---
 
 ## Region display
 
@@ -152,13 +156,17 @@ The tools will find 2 regions :
 
 <img width="1917" height="871" alt="display_region" src="https://github.com/user-attachments/assets/a88c1b26-09da-452c-9526-aa86549e6d72" />
 
-## Computes proximities tree
+---
+
+## Computes proximity trees
 
 * Select the *Phylogenetic* tab
 * Compute the local tree : this will generate a tree for the region visualized. Just click on the *Plot tree of the selected region* button (A). It is possible to save it by clicking on the "Save tree" (B) => the tree will be save into the *export/phylo/tree.nwk* file (in the working directory). We can check that our four individuals are very close.
 * Compute the tree on the whole pangenome : click on the ** button (C).
 
 <img width="1922" height="876" alt="tuto_phylo" src="https://github.com/user-attachments/assets/dca40c57-5d03-43f6-befb-bff9e68667a1" />
+
+---
 
 ## Computes the sequences
 
