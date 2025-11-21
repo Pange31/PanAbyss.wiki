@@ -6,12 +6,12 @@ To do that it modelizes the pangenome into a neo4j database and uses a set of Py
 
 The following section describe the different functionalities:
 
-* Installation
-* Database management
-* Shared region discovery
-* Visualization
-* Phylogentic tools
-* Sequences
+* [Installation](#installation)
+* [Database management](#database-management)
+* [Shared region discovery](#shared-region-discovery)
+* [Visualization](#visualization)
+* [Phylogeny tools](#phylogeny-tools)
+* [Sequences](#sequences)
 
 --- 
 
@@ -34,7 +34,7 @@ This page allow to explore the pangenome to find region of interest.
 
 --- 
 
-## Phylogentic tools
+## Phylogeny tools
 
 --- 
 
