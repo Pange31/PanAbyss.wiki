@@ -1,0 +1,1 @@
+This page allow to explore the pangenome to find region of interest.
