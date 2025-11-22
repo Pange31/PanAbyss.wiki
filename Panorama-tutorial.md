@@ -97,7 +97,7 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
   - Docker container name: choose a name, e.g., `tuto_cattle_chr6` (A)
   - Select the GFA file `6.pggb.gfa` (B) and enter `6` in the corresponding input field (C)
   - Click the "Create new DB" button (D) and then on the confirmation button (E). Then wait for the confirmation message (this may take several minutes, about 5 to 10 minutes with an ssd and according to your ressources).
-- *Important note* : the input field (C) allow to define the chromosome associated to a file. If there is a unique gfa file containing multiple chromosomes then this value must not be set (Panorama will use the chromosome value defined in P / W lines). In other case it is strongly recommended to set it : 
+- **Important note** : the input field (C) allow to define the chromosome associated to a file. If there is a unique gfa file containing multiple chromosomes then this value must not be set (Panorama will use the chromosome value defined in P / W lines). In other case it is strongly recommended to set it : 
   - If there is no chromosome: set this value to zero (compulsory, else the database won't be correctly constructed).
   - In other case (one gfa file per chromosome): set the chromosome value associated to each file (even if there is a unique file). It is possible to let the value empty, in this case Panorama will use the value defined in P / W lines, but it is recommended to set it because the gfa format is not always well followed.
 
