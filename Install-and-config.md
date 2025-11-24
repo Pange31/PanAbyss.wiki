@@ -74,9 +74,11 @@ Working Directory/
 * *logs/gunicorn/*: contains gunicorn log in server mode.
 
 
-### Configuration file
+## Configuration
 
-The configuration file conf.json allow to switch in server mode or to defined some value used by the Back End functions. Here are the parameters:
+The configuration is defined through the configuration file (conf.json)
+
+This file allows to switch in server mode or to defined some value used by the Back End functions. Here are the parameters:
   - *server_mode*: if set to true then Panorama will mask the management DB page and download the computed files. Else Panorama is launched in local mode.
   - *admin_mode* : if set to false then everyone can access to Panorama in server mode. If False then the admin_users login / password will be used to log in Panorama. This allow to access to database management page in server mode to manage data (first loading, reset, etc.).
   - *admin_users*: {"admin": "1234"} : set the login / password of Panorama in server mode if admin mode is set to true.
