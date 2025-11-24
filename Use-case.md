@@ -112,7 +112,8 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 - Select the associated genome in the list : *ARS_UCD12_0*(B)
 - Click on "Load" button (C) and wait for the confirmation message (it will take several minutes, about 2 minutes with an ssd)
 
-<img width="906" height="509" alt="tuto_load_annotations" src="https://github.com/user-attachments/assets/fd8a6eaa-093f-4f9b-abcf-401b69751c12" />
+<img width="906" height="509" alt="tuto_annotations" src="https://github.com/user-attachments/assets/bc75137a-819c-4e1b-a4fd-4c648e179da0" />
+
 
 ---
 
