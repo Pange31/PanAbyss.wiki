@@ -19,6 +19,17 @@ The following section describe the different functionalities:
 
 Database management contains all functionalities to create database, it includes graph creation, annotations loading, and other operations to administrate the database : reset, generate import file, dumping, etc.
 
+The global process of database creation is the following:
+1. Creation of the database from gfa files. This creation launch the following steps:
+* Conversion of gfa files into neo4j csv files.
+* Create the database using neo4j import procedure using: neo4j.dump file if present in *data/import* directory, else *data/import/*.csv* files in the *data/import* directory, else create an empty database.
+* Create the neo4j docker container using the name set.
+* Create the stats and the indexes. 
+2. Creation of annotation from gff / gtf files. This creation works in 2 steps:
+* Create annotations nodes into database.
+* Link the annotations to the pangenome's nodes.
+
+
 ### GFA loading
 
 <img width="1545" height="884" alt="create_db" src="https://github.com/user-attachments/assets/531a29f8-56b8-4697-8a1d-ec03d5636b20" />
@@ -27,8 +38,8 @@ This part allows to load gfa files and to create the database. If it is possible
 
 * **A**: name of the docker neo4j container. This name should be set to understand the data loaded in the database, for example : cattle_24haplotypes_pggb. This name is permanent unless the database is deleted (see reset).
 * **B**: Neo4j image. This is a list of neo4j images compatible with the tool.
-* **C**: this dropdown allows to load directly a gfa file into the **/data/gfa directory**. It is only for small gfa files, otherwise it is required to put the gfa files directly into **/data/gfa directory** directory.
-* **D**: List of gfa files into **/data/gfa directory** directory. If the list is not up to date refresh the page. The select all the gfa files to load.
+* **C**: this dropdown allows to load directly a gfa file into the **/data/gfa** directory. It is only for small gfa files, otherwise it is required to put the gfa files directly into **/data/gfa** directory.
+* **D**: List of gfa files into **/data/gfa** directory. If the list is not up to date refresh the page. The select all the gfa files to load.
 * **E**: chromosome associated to the file. It is important to understand this input. The are 3 possibilities when loading gfa files:
   - A unique GFA file with no chromosome: in this case it is required to set a chromosome value to zero.
   - A unique GFA file with multiple chromosomes: in this case the chromosome is defined in the P or W lines and the is no value to set in this input. For P lines, the format must follow one of the two format below:
@@ -42,6 +53,14 @@ This part allows to load gfa files and to create the database. If it is possible
 
 ### Annotations loading
 
+<img width="1049" height="622" alt="load_annotations" src="https://github.com/user-attachments/assets/f5aa74be-7f8f-442d-82e4-f01b1fd0d3f0" />
+
+This part allows to load gtf / gff files into the database. The load button will be clickable only once the database will be fully created.
+
+* **A**: this dropdown allows to load directly a gff/gtf file into the **/data/annotations** directory. It is only for small files, otherwise it is required to put the files directly into **/data/annotations** directory.
+* **B**:  annotations file (gff or gtf files) present in *data/annotations* directory (may require a page refresh if a file is not present). Select the annotations you wan't to load. An annotation can be load at any time.
+* **C**: haplotype associated to the annotation file. It is required to select a reference for each annotation file, this haplotype will be used to link the annotation to the pangenome's node thank's to the defined haplotype coordinates.
+* **D**: Load button to launch the creation of annotation into database. For big annotation files it may require several minutes. This button is available only if database has been created.
 
 --- 
 
