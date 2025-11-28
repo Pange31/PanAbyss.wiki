@@ -164,6 +164,27 @@ Example: if *W = 50%* and *X = 10%" with 10 selected haplotypes and 10 non selec
 
 ## Phylogeny tools
 
+The phylogeny tools allows to compute and visualize proximity trees: a global tree (on the whole pangenome) and a local tree (on the visualized region).
+
+* The global tree is computed by a random sampling of the whole graph. The selected nodes are then used to construct a matrix of absence / presence (PAV-matrix) of the node for each individual. Then a tree can be compute from this matrix by 2 methods:
+  - Neighbor joining: a fast method adapted to big pangenomes, but less accurate. A distance matrix is computed from the PAV-matrix (hamming distance) and the neighbor joining algorithm is applied on it to computes the tree.
+  - RaxML-NG method: use the RaxMl-NG method on the PAV-matrix. This method give better results but is slow for big pangenome's graphs.
+
+* The local tree are computed on the nodes currently displayed. A distance matrix is computed by applying a Jaccard index on the nodes (by taking into account the direction traversal of the nodes (direct / reverse). The neighbor joining algorithm is applied on this matrix to computes the tree.
+
+
+<img width="1878" height="860" alt="phylo" src="https://github.com/user-attachments/assets/1c891852-cf4c-42c8-93fa-47c471c5ca77" />
+
+* **A**: if a reference tree exists (newick format) for this species it is possible to load it to display it.
+* **B**: select the method to compute the tree.
+* **C**: limit the tree to a unique chromosome.
+* **D**: compute the global tree.
+* **E**: global tree display.
+* **F**: compute the local tree.
+* **G**: save the local tree in *export/phyl* directory or download it in server mode.
+* **H**: local tree display.
+
+
 --- 
 
 ## Sequences
