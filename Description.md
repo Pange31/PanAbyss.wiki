@@ -188,3 +188,11 @@ The phylogeny tools allows to compute and visualize proximity trees: a global tr
 --- 
 
 ## Sequences
+
+<img width="1872" height="549" alt="sequence" src="https://github.com/user-attachments/assets/a707493d-6cc6-46c3-adc7-13f5a4e0e636" />
+
+This page allows to get the sequences for each individual in the displayed region.
+
+* **A**: get the sequences for the current displayed region.
+
+
