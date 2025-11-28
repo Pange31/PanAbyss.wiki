@@ -80,6 +80,7 @@ This section allows some specific operations on database:
 
 This page allow to explore the pangenome to find region of interest. This search will look for nodes shared by selected individuals (specifics nodes or specific deletions). Because many nodes can be detected and because they are often located in nearby regions, regions are then constructed by grouping nearby nodes (size set by the user).
 
+### Search parameters
 
 <img width="1370" height="568" alt="search_regions" src="https://github.com/user-attachments/assets/20ca6cb1-fccb-4aa7-ad2b-755ed1825955" />
 
@@ -95,6 +96,13 @@ Here is a description of the different parameters:
 * **H**: limit the search to a unique chromosome.
 * **I**: reference haplotype to define coordinates and annotations in the results.
 * **J**: launch the computation.
+
+### Search results
+
+<img width="1365" height="593" alt="search_results" src="https://github.com/user-attachments/assets/eaafddfc-4f0c-42ac-bf2e-d35405356fb0" />
+
+
+
 
 --- 
 
