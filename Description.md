@@ -62,6 +62,18 @@ This part allows to load gtf / gff files into the database. The load button will
 * **C**: haplotype associated to the annotation file. It is required to select a reference for each annotation file, this haplotype will be used to link the annotation to the pangenome's node thank's to the defined haplotype coordinates.
 * **D**: Load button to launch the creation of annotation into database. For big annotation files it may require several minutes. This button is available only if database has been created.
 
+### Database management
+
+<img width="1095" height="657" alt="DB_management" src="https://github.com/user-attachments/assets/9587fb32-dde7-4951-b19c-23a8a90173b3" />
+
+This section allows some specific operations on database:
+* **A**: reset all database. This operation completely reset the project and the data.
+* **B**: delete all annotations into database. The pangenome data are preserved.
+* **C**: this allow to generate the neo4j csv import files. This can be used to regenerate csv files into *data/import* directory and to use them to create another database (generation of csv files is a long step in database creation for big gfa files). These csv files can be used in another *data/import* directory of another project.
+* **D**: create all indexes in the database. Normally this step is done when creating a database but if the database has been successfully created but not the indexes it is possible to recreate it.
+* **E**: create stats. Normally this step is done when creating a database but if the database has been successfully created but not the stats it is possible to recreate it.
+* **F**: Dump db. This will generate a neo4j.dump file into *data/import* directory. As for the csv files, this file can be used to recreate a new database by putting it into the *data/import/ directory of a new project. Advantage of this import procedure: it is faster because it recreate the whole database (including indexes). But neo4j uses the size of the dump file in memory so it is not made for big database (in this case it is required to use the csv files).
+
 --- 
 
 ## Shared region discovery
