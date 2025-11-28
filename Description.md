@@ -38,6 +38,10 @@ This part allows to load gfa files and to create the database. If it is possible
 * **E**: Once GFA files are selected and chromosomes are defined for each file, click on the "Create new DB" button.
 * **F**: After clicking on *F* a confirmation is asked because the process will delete all existing data. Click on the button to continue.
 * **H**: The spinner will remain displayed until the operation is complete. If the tool has been launched with the *launch.sh* script and if the graph is huge, the server will probably loose connection and an error will be displayed but the process of database creation won't be stopped, watch the log files or console log to see when the process is terminated.
+* **E**: After database creation, the E button will be modified into *Load GFA* button. This allows to load GFA after the creation of the database but it is not recommended for big GFA files because this procedure is far slower than the GFA files importation in the creation procedure.
+
+### Annotations loading
+
 
 --- 
 
