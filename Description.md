@@ -17,6 +17,28 @@ The following section describe the different functionalities:
 
 ## Database management
 
+Database management contains all functionalities to create database, it includes graph creation, annotations loading, and other operations to administrate the database : reset, generate import file, dumping, etc.
+
+### GFA loading
+
+<img width="1545" height="884" alt="create_db" src="https://github.com/user-attachments/assets/531a29f8-56b8-4697-8a1d-ec03d5636b20" />
+
+This part allows to load gfa files and to create the database. If it is possible to load gfa files after database creation it is not recommended for big gfa files.
+
+* **A**: name of the docker neo4j container. This name should be set to understand the data loaded in the database, for example : cattle_24haplotypes_pggb. This name is permanent unless the database is deleted (see reset).
+* **B**: Neo4j image. This is a list of neo4j images compatible with the tool.
+* **C**: this dropdown allows to load directly a gfa file into the **/data/gfa directory**. It is only for small gfa files, otherwise it is required to put the gfa files directly into **/data/gfa directory** directory.
+* **D**: List of gfa files into **/data/gfa directory** directory. If the list is not up to date refresh the page. The select all the gfa files to load.
+* **E**: chromosome associated to the file. It is important to understand this input. The are 3 possibilities when loading gfa files:
+  - A unique GFA file with no chromosome: in this case it is required to set a chromosome value to zero.
+  - A unique GFA file with multiple chromosomes: in this case the chromosome is defined in the P or W lines and the is no value to set in this input. For P lines, the format must follow one of the two format below:
+    - ```genome#haplotype#chromosome```
+    - ```genome.haplotype.chromosome```
+  - One file per chromosome: in this case it is possible to use the chromosome defined in the P / W lines (in this case let the value of the input empty) but it is recommended to set the value directly in the input associated to each gfa file to avoid problem of P lines format typically.
+* **E**: Once GFA files are selected and chromosomes are defined for each file, click on the "Create new DB" button.
+* **F**: After clicking on *F* a confirmation is asked because the process will delete all existing data. Click on the button to continue.
+* **H**: The spinner will remain displayed until the operation is complete. If the tool has been launched with the *launch.sh* script and if the graph is huge, the server will probably loose connection and an error will be displayed but the process of database creation won't be stopped, watch the log files or console log to see when the process is terminated.
+
 --- 
 
 ## Shared region discovery
