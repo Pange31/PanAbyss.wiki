@@ -101,6 +101,14 @@ Here is a description of the different parameters:
 
 <img width="1365" height="593" alt="search_results" src="https://github.com/user-attachments/assets/eaafddfc-4f0c-42ac-bf2e-d35405356fb0" />
 
+The result table shows the different found region and display there coordinates with the selected haplotype. 3 columns display annotations before, within and after the region. The size columns indicate *region size* (end of the region - start of the region), *shared size* (cumulated size oh detected nodes within the region) and *deleted nodes size*. This last size is computed as the median size of all paths found into the deleted region.
+
+This results offers the following functionalities:
+* **A**: export the results into a csv file.
+* **B** : same functionality but with the sequences of each region.
+* **C** : load a csv with regions. The computation can take several minutes and it can be usefull to save the results and load it later to avoid a new search.
+* **D**: by selecting a region in the first column, Panorama will display it.
+* **E**: by clicking on a region size the sequence will be displayed.
 
 
 
