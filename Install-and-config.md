@@ -93,6 +93,7 @@ This file allows to switch in server mode or to defined some value used by the B
   - *login*: neo4j login, default is *neo4j*.
   - *password*: neo4j password, default is *Administrateur*0
   - *container_name*: neo4j docker container name, set by application and must not be modified.
+  - *read_buffer_size*: max size of the csv file used by neo4j import procedure. This should be greated than the biggest S line in the GFA file.
 
 ### Local / server mode
 
