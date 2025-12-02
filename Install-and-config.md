@@ -7,8 +7,8 @@
 To see installation instruction, refer to the github project page or to the tutorial. Apart from the prerequisites (min RAM, docker, conda, SSD), the installation is simple since it only involves downloading the latest release and unzipping it into a working directory (the directory where the data will be stored).
 
 Application is then launched by the adapted script:
-* launch.sh : to launch Panorama in local mode on Linux system.
-* launch_gunicorn.sh : to launch Panorama in server mode on Linux system.
+* launch.sh : to launch Panorama in local mode on Linux / Mac system.
+* launch_gunicorn.sh : to launch Panorama in server mode on Linux / Mac system.
 * launch.bat : to launch Panorama in local mode on Windows system.
 
 It is possible to modify application port by setting it after the launching script (ex: ./launch.sh 8052).
@@ -66,10 +66,10 @@ Working Directory/
 * *install/*: contains files use for the first installation or for update.
 * *install/conf/*: contains the neo4j and panorama configuration files.
 * *conf.json*: panorama configuration file.
-* *launch.sh*: script to launch panorama in local mode (Linux).
+* *launch.sh*: script to launch panorama in local mode (Linux/Mac).
 * *launch.bat*: script to launch panorama in local mode (Windows).
-* *launch_gunicorn.sh*: script to launch panorama in server mode (Linux).
-* *stop_server.sh*: script to stop server (Linux).
+* *launch_gunicorn.sh*: script to launch panorama in server mode (Linux/Mac).
+* *stop_server.sh*: script to stop server (Linux/Mac).
 * *logs/*: contains log of Panorama.
 * *logs/gunicorn/*: contains gunicorn log in server mode.
 
