@@ -7,12 +7,12 @@
 To see installation instruction, refer to the github project page or to the tutorial. Apart from the prerequisites (min RAM, docker, conda, SSD), the installation is simple since it only involves downloading the latest release and unzipping it into a working directory (the directory where the data will be stored).
 
 Application is then launched by the adapted script:
-* launch.sh : to launch Panorama in local mode on Linux / Mac system.
-* launch_gunicorn.sh : to launch Panorama in server mode on Linux / Mac system.
-* launch.bat : to launch Panorama in local mode on Windows system.
+* launch.sh : to launch PanAbyss in local mode on Linux / Mac system.
+* launch_gunicorn.sh : to launch PanAbyss in server mode on Linux / Mac system.
+* launch.bat : to launch PanAbyss in local mode on Windows system.
 
 It is possible to modify application port by setting it after the launching script (ex: ./launch.sh 8052).
-Default port is 8050 and Panorama is available at [Panorama](https://localhost:8050). 
+Default port is 8050 and PanAbyss is available at [PanAbyss](https://localhost:8050). 
 The database can be access directly at [neo4j](https://localhost:7474) (default login/password : neo4j / Administrateur)
 
 This section describe the folder description, the configuration file and the local / server mode.
@@ -50,8 +50,8 @@ Working Directory/
 
 * *Working Directory/*: where the release has been unzip
 * *data/import/*: contains the csv files computed from the gfa file used to generate neo4j database.
-* *data/gfa/*: place the GFA files in this directory to use them in Panorama. 
-* *data/annotations/: place the GTF / GFF files in this directory to use them in Panorama. 
+* *data/gfa/*: place the GFA files in this directory to use them in PanAbyss. 
+* *data/annotations/: place the GTF / GFF files in this directory to use them in PanAbyss. 
 * *data/conf/: contains the neo4j configuration file (neo4j.conf).
 * *data/data/: contains the neo4j data (it is possible to copy the whole directory to copy it in another project).
 * *data/logs/: contains neo4j logs.
@@ -64,13 +64,13 @@ Working Directory/
 * *export/phylo/tree.nwk*: local tree in newick format.
 * *export/phylo/last_tree.nwk*: last global tree computed.
 * *install/*: contains files use for the first installation or for update.
-* *install/conf/*: contains the neo4j and panorama configuration files.
-* *conf.json*: panorama configuration file.
-* *launch.sh*: script to launch panorama in local mode (Linux/Mac).
-* *launch.bat*: script to launch panorama in local mode (Windows).
-* *launch_gunicorn.sh*: script to launch panorama in server mode (Linux/Mac).
+* *install/conf/*: contains the neo4j and PanAbyss configuration files.
+* *conf.json*: PanAbyss configuration file.
+* *launch.sh*: script to launch PanAbyss in local mode (Linux/Mac).
+* *launch.bat*: script to launch PanAbyss in local mode (Windows).
+* *launch_gunicorn.sh*: script to launch PanAbyss in server mode (Linux/Mac).
 * *stop_server.sh*: script to stop server (Linux/Mac).
-* *logs/*: contains log of Panorama.
+* *logs/*: contains log of PanAbyss.
 * *logs/gunicorn/*: contains gunicorn log in server mode.
 
 
@@ -79,15 +79,15 @@ Working Directory/
 The configuration is defined through the configuration file (conf.json)
 
 This file allows to switch in server mode or to defined some value used by the Back End functions. Here are the parameters:
-  - *server_mode*: if set to true then Panorama will mask the management DB page and download the computed files. Else Panorama is launched in local mode.
-  - *admin_mode* : if set to false then everyone can access to Panorama in server mode. If False then the admin_users login / password will be used to log in Panorama. This allow to access to database management page in server mode to manage data (first loading, reset, etc.).
-  - *admin_users*: {"admin": "1234"} : set the login / password of Panorama in server mode if admin mode is set to true.
+  - *server_mode*: if set to true then PanAbyss will mask the management DB page and download the computed files. Else PanAbyss is launched in local mode.
+  - *admin_mode* : if set to false then everyone can access to PanAbyss in server mode. If False then the admin_users login / password will be used to log in PanAbyss. This allow to access to database management page in server mode to manage data (first loading, reset, etc.).
+  - *admin_users*: {"admin": "1234"} : set the login / password of PanAbyss in server mode if admin mode is set to true.
   - *server_log_mode*: set log method : "console", "file" or "both".
   - *log_retention_days*: set the lod retention in days.
   - *log_level* : *DEBUG* / *INFO* / *WARNING* / *CRTICAL*.
   - *gunicorn_log_level*: log level for gunicorn server : *debug* / *info* / *warning* / *error*.
   - *db_gfa_loading_batch_size*: when big gfa are loaded, the data will be treated in batch mode. If this value is high then the treatment will go faster but will consume more memory. Default value is 2000000.
-  - *max_nodes_to_visualize*: maximuml nodes that can be visualized in Panorama. Default value is 30000.
+  - *max_nodes_to_visualize*: maximuml nodes that can be visualized in PanAbyss. Default value is 30000.
   - *http_port*: neo4j http port, default is 7474. For multi instance working in parallel on the same machine it is required to attribute an unique port to each instance.
   - *bolt_port*: neo4j bolt port, default is 7687. For multi instance working in parallel on the same machine it is required to attribute an unique port to each instance.
   - *login*: neo4j login, default is *neo4j*.
@@ -97,11 +97,11 @@ This file allows to switch in server mode or to defined some value used by the B
 
 ### Local / server mode
 
-When using the script *launch.sh* / *launch.bat*, Panorama is launched in local mode with dash dev server. All the computed files will be placed into *export* directory and all management function are available.
+When using the script *launch.sh* / *launch.bat*, PanAbyss is launched in local mode with dash dev server. All the computed files will be placed into *export* directory and all management function are available.
 
-To use Panorama in server mode, it is required to modify the configuration file and to use the *launch_gunicorn.sh* script:
+To use PanAbyss in server mode, it is required to modify the configuration file and to use the *launch_gunicorn.sh* script:
 * Set the *server_mode* value to *true*
 * To initialize data it is required to access management page. To do this, you must either:
    - Start the application without server mode if the server is not yet accessible, then switch to server mode once the data is loaded.
-   - Or Set the *admin_mode* value to *true* while loading the data. In this case, you must define a login/password in the configuration file under: ```*admin_user": { "login": "password" }```. This credential will be requested when connecting to Panorama.
-* The level log is defined into the configuration file for Panorama and gunicorn. For gunicorn it is recommended to use a rotation configuration for the log.
+   - Or Set the *admin_mode* value to *true* while loading the data. In this case, you must define a login/password in the configuration file under: ```*admin_user": { "login": "password" }```. This credential will be requested when connecting to PanAbyss.
+* The level log is defined into the configuration file for PanAbyss and gunicorn. For gunicorn it is recommended to use a rotation configuration for the log.
