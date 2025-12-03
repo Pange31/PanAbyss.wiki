@@ -1,9 +1,9 @@
-This tutorial explains how to install Panorama and load a test pangenome (Cattle chromosome 6) with annotations.  
+This tutorial explains how to install PanAbyss and load a test pangenome (Cattle chromosome 6) with annotations.  
 It is adapted for Linux systems.
 
 ---
 
-## Panorama Installation
+## PanAbyss Installation
 
 ### Check Prerequisites
 
@@ -27,10 +27,10 @@ Ensure the following before starting:
 
 ### Get the Tool
 
-- For testing, Panorama will be installed in the working directory: `~/work/project/panorama/tuto`.
-- In this directory, download the latest Panorama release:
+- For testing, PanAbyss will be installed in the working directory: `~/work/project/PanAbyss/tuto`.
+- In this directory, download the latest PanAbyss release:
  ```shell 
-wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
+wget -qO- https://api.github.com/repos/Pange31/PanAbyss/releases/latest \
   | grep "browser_download_url" \
   | grep -i ".zip" \
   | cut -d '"' -f 4 \
@@ -49,7 +49,7 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
 
 ## Retrieve Data
 
-- Navigate to the working directory (e.g., `~/work/project/panorama/tuto`).
+- Navigate to the working directory (e.g., `~/work/project/PanAbyss/tuto`).
 - Go to the GFA data directory:
   ```shell 
   cd data/gfa 
@@ -97,9 +97,9 @@ wget -qO- https://api.github.com/repos/Pange31/Panorama/releases/latest \
   - Docker container name: choose a name, e.g., `tuto_cattle_chr6` (A)
   - Select the GFA file `6.pggb.gfa` (B) and enter `6` in the corresponding input field (C)
   - Click the "Create new DB" button (D) and then on the confirmation button (E). Then wait for the confirmation message (this may take several minutes, about 5 to 10 minutes with an ssd and according to your ressources).
-- **Important note**: the input field (C) allow to define the chromosome associated to a file. If there is a unique gfa file containing multiple chromosomes then this value must not be set (Panorama will use the chromosome value defined in P / W lines). In other case it is strongly recommended to set it: 
+- **Important note**: the input field (C) allow to define the chromosome associated to a file. If there is a unique gfa file containing multiple chromosomes then this value must not be set (PanAbyss will use the chromosome value defined in P / W lines). In other case it is strongly recommended to set it: 
   - If there is no chromosome: set this value to zero (compulsory, else the database won't be correctly constructed).
-  - In other case (one gfa file per chromosome): set the chromosome value associated to each file (even if there is a unique file). It is possible to let the value empty, in this case Panorama will use the value defined in P / W lines, but it is recommended to set it because the gfa format is not always well followed.
+  - In other case (one gfa file per chromosome): set the chromosome value associated to each file (even if there is a unique file). It is possible to let the value empty, in this case PanAbyss will use the value defined in P / W lines, but it is recommended to set it because the gfa format is not always well followed.
 
 <img width="1147" height="851" alt="tuto_create_db" src="https://github.com/user-attachments/assets/6f3e580f-2af0-4c44-8767-935ddd7aa40f" />
 
