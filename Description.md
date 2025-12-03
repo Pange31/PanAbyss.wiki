@@ -1,6 +1,6 @@
-# Panorama
+# PanAbyss
 
-Panorama is a tool designed to explore and visualize pangenome.
+PanAbyss is a tool designed to explore and visualize pangenome.
 
 To do that it modelizes the pangenome into a neo4j database and uses a set of Python functions that allow processing of this database. This enables searching for regions of interest, querying pangenome regions by genomic coordinates or annotation, computing proximity trees between individuals, retrieving the sequences of a visualized region, and more.
 
@@ -107,7 +107,7 @@ This results offers the following functionalities:
 * **A**: export the results into a csv file.
 * **B** : same functionality but with the sequences of each region.
 * **C** : load a csv with regions. The computation can take several minutes and it can be usefull to save the results and load it later to avoid a new search.
-* **D**: by selecting a region in the first column, Panorama will display it.
+* **D**: by selecting a region in the first column, PanAbyss will display it.
 * **E**: by clicking on a region size the sequence will be displayed.
 
 
