@@ -178,7 +178,7 @@ The tools will find 2 regions:
 
 To get the sequences of each individuals in the vbisualized region, follow these step:
 * Select the *Sequences* tab
-* Click on the ** button (A): it will display a table with sequences associated to each individuals for the current visualized region.
+* Click on the *button (A)*: it will display a table with sequences associated to each individuals for the current visualized region.
 
 
 <img width="1917" height="822" alt="tuto_sequences" src="https://github.com/user-attachments/assets/7efaf824-f5fc-4604-a723-cc3eb7b53c14" />
