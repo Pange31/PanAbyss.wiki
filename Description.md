@@ -174,17 +174,19 @@ The phylogeny tools allows to compute and visualize proximity trees: a global tr
 
 * The local tree are computed on the nodes currently displayed. A distance matrix is computed by applying a Jaccard index on the nodes (by taking into account the direction traversal of the nodes (direct / reverse). The neighbor joining algorithm is applied on this matrix to computes the tree.
 
+<img width="1756" height="1040" alt="Phylo" src="https://github.com/user-attachments/assets/2e538fb5-c25c-4371-a50f-e1fac9e62b4a" />
 
-<img width="1878" height="860" alt="phylo" src="https://github.com/user-attachments/assets/1c891852-cf4c-42c8-93fa-47c471c5ca77" />
+
 
 * **A**: if a reference tree exists (newick format) for this species it is possible to load it to display it.
-* **B**: select the method to compute the tree.
-* **C**: limit the tree to a unique chromosome.
-* **D**: compute the global tree.
-* **E**: global tree display.
-* **F**: compute the local tree.
-* **G**: save the local tree in *export/phyl* directory or download it in server mode.
-* **H**: local tree display.
+* **B**: compute the global tree.
+* **C**: select the method to compute the tree.
+* **D**: limit the tree to a unique chromosome.
+* **E**: load the last computed global tree.
+* **F**: global tree display.
+* **G**: compute the local tree.
+* **H**: save the local tree in *export/phyl* directory or download it in server mode.
+* **I**: local tree display.
 
 
 --- 
