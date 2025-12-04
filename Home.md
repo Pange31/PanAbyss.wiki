@@ -1,1 +1,1 @@
-Welcome to the Panorama wiki!
+Welcome to the PanAbyss wiki!
