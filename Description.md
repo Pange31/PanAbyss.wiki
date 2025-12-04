@@ -117,7 +117,8 @@ This results offers the following functionalities:
 ## Visualization
 
 
-<img width="1879" height="875" alt="display" src="https://github.com/user-attachments/assets/7d746c71-2240-4ee7-ae62-6336de140852" />
+<img width="1888" height="893" alt="Display" src="https://github.com/user-attachments/assets/17314ee8-db54-4297-be95-647b3483693c" />
+
 
 
 The display screen offers numerous options for customizing the display:
@@ -128,8 +129,9 @@ The display screen offers numerous options for customizing the display:
 * **E**: click to sarch and display the region.
 * **F**: information about the current displayed region.
 * **G**: list of haplotypes. Unselect the haplotypes you don't want to visualize: nodes containing only these hapotypes won't be displayed.
-* **H**: save the displayed graph in png. The graph are saved in *export/graphs* directory or downloaded in server mode.
-* **I**: save the displayed graph in jpg. The graph are saved in *export/graphs* directory or downloaded in server mode.
+* **H1**: save the displayed graph in png. The graph are saved in *export/graphs* directory or downloaded in server mode.
+* **H2**: save the displayed graph in jpg. The graph are saved in *export/graphs* directory or downloaded in server mode.
+* **H3**: save the displayed graph in svg. The graph is downloaded in local or server mode.
 * **J**: select before a sub-region of the graph by clicking on *shift* key and then select nodes with the mouse. Then click on this button to zoom on the selected region.
 * **K**: reset zoom. Returns to the first region before zooming.
 * **L**: zoom out 2000 bp. This will loop for the region 1000 bp before and 1000 bp after the current displayed region.
