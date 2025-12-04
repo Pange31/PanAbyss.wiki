@@ -117,7 +117,7 @@ This results offers the following functionalities:
 ## Visualization
 
 
-<img width="1888" height="893" alt="Display" src="https://github.com/user-attachments/assets/17314ee8-db54-4297-be95-647b3483693c" />
+<img width="1410" height="897" alt="Dislpay" src="https://github.com/user-attachments/assets/c69658dd-b0ba-4427-9462-c6724c56c300" />
 
 
 
