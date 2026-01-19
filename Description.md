@@ -99,16 +99,17 @@ Here is a description of the different parameters:
 
 ### Search results
 
-<img width="1365" height="593" alt="search_results" src="https://github.com/user-attachments/assets/eaafddfc-4f0c-42ac-bf2e-d35405356fb0" />
+<img width="869" height="460" alt="search_result_2" src="https://github.com/user-attachments/assets/60d5476a-40e3-4064-a833-36490792175e" />
+
 
 The result table shows the different found region and display there coordinates with the selected haplotype. 3 columns display annotations before, within and after the region. The size columns indicate *region size* (end of the region - start of the region), *shared size* (cumulated size oh detected nodes within the region) and *deleted nodes size*. This last size is computed as the median size of all paths found into the deleted region.
 
 This results offers the following functionalities:
-* **A**: export the results into a csv file.
-* **B** : same functionality but with the sequences of each region.
-* **C** : load a csv with regions. The computation can take several minutes and it can be usefull to save the results and load it later to avoid a new search.
-* **D**: by selecting a region in the first column, PanAbyss will display it.
-* **E**: by clicking on a region size the sequence will be displayed.
+* **Exp1**: export the results into a csv file.
+* **Exp2** : same functionality but with the sequences of each region.
+* **Load** : load a csv with regions. The computation can take several minutes and it can be usefull to save the results and load it later to avoid a new search.
+* **Sel**: by selecting a region in the first column, PanAbyss will display it.
+* **Seq**: by clicking on this column the sequence will be displayed.
 
 
 
