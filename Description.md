@@ -143,7 +143,7 @@ The display screen offers numerous options for customizing the display:
     - Link shape : the dashed links represent structural variations for which nodes are likely missing for the associated individuals.
     - Link direction : The direction is defined as follows: if the reference individual traverses the link, their direction is used; otherwise, the direction most commonly observed among the individuals passing through the link is chosen. For color-coded individuals, the specific direction for each is indicated by their assigned color. 
 * **P1**: set the minimal node's size to display. By setting to 10 for example, it allows to filter the SNP and to make the graph easier to visualize.
-* **Alg**: set the layout (default is *fcose*). The *Dagre* layout will provide a linear visualization of the data, which is often less aesthetically pleasing but easier to read in some cases.
+* **Alg**: set the layout (default is *fcose*). The *Dagre* layout will provide a linear visualization of the data, which is often less aesthetically pleasing but easier to read in some cases. The *Preset* layout computes coordinates based on the mean position, it allows to display more nodes than other layout.
 * **P2**: Set the edges size for colored haplotypes (see **Col**).
 * **P3**: hide labels. Usefull when too many annotations are displayed.
 * **P4**: show exons. It will color nodes associated to an exon annotation with the selected color.
