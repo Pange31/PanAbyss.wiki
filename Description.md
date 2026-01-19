@@ -116,40 +116,41 @@ This results offers the following functionalities:
 
 ## Visualization
 
-
-<img width="1410" height="897" alt="Dislpay" src="https://github.com/user-attachments/assets/c69658dd-b0ba-4427-9462-c6724c56c300" />
+<img width="1067" height="875" alt="Display2" src="https://github.com/user-attachments/assets/dc09be66-4093-4f95-869c-8a0422d27015" />
 
 
 
 The display screen offers numerous options for customizing the display:
-* **A**: reference haplotype to define coordinates.
-* **B**: chromosome on which the coordinates are defined.
-* **C**: search a region by coordinates on the reference haplotype / chromosome.
-* **D**: search a region by annotation (gene name or gene id) on the reference haplotype / chromosome.
-* **E**: click to sarch and display the region.
-* **F**: information about the current displayed region.
-* **G**: list of haplotypes. Unselect the haplotypes you don't want to visualize: nodes containing only these hapotypes won't be displayed.
+* **Hap**: reference haplotype to define coordinates.
+* **Chr**: chromosome on which the coordinates are defined.
+* **Sear1**: search a region by coordinates on the reference haplotype / chromosome.
+* **Sear2**: search a region by annotation (the feature is selected in the dropdown and the name is set in the input box) on the reference haplotype / chromosome.
+* **Sear3**: click to sarch and display the region.
+* **Reg**: information about the current displayed region.
+* **H**: list of haplotypes. Unselect the haplotypes you don't want to visualize: nodes containing only these hapotypes won't be displayed.
 * **H1**: save the displayed graph in png. The graph are saved in *export/graphs* directory or downloaded in server mode.
 * **H2**: save the displayed graph in jpg. The graph are saved in *export/graphs* directory or downloaded in server mode.
 * **H3**: save the displayed graph in svg. The graph is downloaded in local or server mode.
-* **J**: select before a sub-region of the graph by clicking on *shift* key and then select nodes with the mouse. Then click on this button to zoom on the selected region.
-* **K**: reset zoom. Returns to the first region before zooming.
-* **L**: zoom out 2000 bp. This will loop for the region 1000 bp before and 1000 bp after the current displayed region.
-* **M**: graph description:
+* **Z1**: select before a sub-region of the graph by clicking on *shift* key and then select nodes with the mouse. Then click on this button to zoom on the selected region.
+* **Z2**: reset zoom. Returns to the first region before zooming.
+* **Z3**: zoom out 2000 bp. This will loop for the region 1000 bp before and 1000 bp after the current displayed region.
+* **Viz**: graph description:
     - Node shape : a node is drawn as a circle, unless if it's a repeated node in which case it will be displayed as a square.
     - Node color : The color of the nodes ranges from blue to red. The bluer the color, the less common the node (node associated with only one or a small number of haplotypes). Conversely, red nodes are those of the core genome shared by all haplotypes.
     - Node size : the size of a node is proportionnal to the size of the sequence associated.
     - Link size : the size of a link is proportional to the number of haplotypes passing through that link.
     - Link shape : the dashed links represent structural variations for which nodes are likely missing for the associated individuals.
     - Link direction : The direction is defined as follows: if the reference individual traverses the link, their direction is used; otherwise, the direction most commonly observed among the individuals passing through the link is chosen. For color-coded individuals, the specific direction for each is indicated by their assigned color. 
-* **N**: set the minimal node's size to display. By setting to 10 for example, it allows to filter the SNP and to make the graph easier to visualize.
-* **O**: set the layout (default is *fcose*). The *Dagre* layout will provide a linear visualization of the data, which is often less aesthetically pleasing but easier to read in some cases.
-* **P**: hide labels. Usefull when too many annotations are displayed.
-* **Q**: show exons. It will color nodes associated to an exon annotation with the selected color.
-* **R**: options selector. When not selected, the color picker view is activate, else the shared path is activated.
-* **S**: color picker option. It allows to define one color per haplotype.
-* **T**: after setting an option, click on this button to refresh the graph.
-* **U**: information about the selected node / edge.
+* **P1**: set the minimal node's size to display. By setting to 10 for example, it allows to filter the SNP and to make the graph easier to visualize.
+* **Alg**: set the layout (default is *fcose*). The *Dagre* layout will provide a linear visualization of the data, which is often less aesthetically pleasing but easier to read in some cases.
+* **P2**: Set the edges size for colored haplotypes (see **Col**).
+* **P3**: hide labels. Usefull when too many annotations are displayed.
+* **P4**: show exons. It will color nodes associated to an exon annotation with the selected color.
+* **P5**: Graph compression : if selected and if nodes size is greater than 1, this will compress the graph: nodes with only one predecessor and one successor will be compacted.
+* **S**: options selector. When not selected, the color picker view is activate, else the shared path is activated.
+* **col**: color picker option. It allows to define one color per haplotype.
+* **Up**: after setting an option, click on this button to refresh the graph.
+* **Inf**: information about the selected node / edge.
 
 <img width="901" height="121" alt="display_shared_path" src="https://github.com/user-attachments/assets/940c0881-8511-4f0e-9e97-24d40a78fc4b" />
 
