@@ -137,10 +137,11 @@ The tools will find 2 regions:
    - The region is 46,563 bp upstream of the *KIT* gene and 144,898 bp downstream of the *U6* gene.
    - There is no annotation within the region.
 * The second region is a deleted region because there is no *shared size* value and only *shared deleted nodes size* value.
+* The graph (G) show where the shared or deleted nodes have been found and their size. The x-axis shows the mean position of the node.
+* By clicking on the *Get sequence* button (F) that will display the sequence of the region.
 
-* Note: by clicking on the *region size* cells that will display the sequence of the region.
+<img width="1341" height="877" alt="results_search" src="https://github.com/user-attachments/assets/fb20daa3-31bb-49b6-b334-5dda4fa7c6e1" />
 
-<img width="1362" height="708" alt="results_search" src="https://github.com/user-attachments/assets/77111462-8388-4868-bcdc-a817ff260712" />
 
 ---
 
