@@ -94,7 +94,8 @@ This file allows to switch in server mode or to defined some value used by the B
   - *password*: neo4j password, default is *Administrateur*0
   - *container_name*: neo4j docker container name, set by application and must not be modified.
   - *read_buffer_size*: max size of the csv file used by neo4j import procedure. This should be greated than the biggest S line in the GFA file.
-
+  - *max_gwas_store*: maximum of stored results for shared region discovery.
+  - *max_gwas_running_inactivity_hours*: maximum refresh time for running job before deleting them.
 ### Local / server mode
 
 When using the script *launch.sh* / *launch.bat*, PanAbyss is launched in local mode with dash dev server. All the computed files will be placed into *export* directory and all management function are available.
