@@ -78,7 +78,7 @@ This section allows some specific operations on database:
 
 ## Shared region discovery
 
-This page allow to explore the pangenome to find region of interest. This search will look for nodes shared by selected individuals (specifics nodes or specific deletions). Because many nodes can be detected and because they are often located in nearby regions, regions are then constructed by grouping nearby nodes (size set by the user).
+This page allow to explore the pangenome to find region of interest. This search will look for nodes shared by selected individuals (specifics nodes or specific deletions). Because many nodes can be detected and because they are often located in nearby regions, regions are then constructed by grouping nearby nodes (size set by the user). For large pangenomes computation can take hours (for human or cattle pangenomes with about 30 haplotypes it takes about 1 to 10 minutes), but once the calculation is complete the result is stored in a database so it can be retrieved immediately later on (this is handle automatically; when the same parameters are selected, the algorithm first checks the database to check if the result already exists). The result storage is limitated by the max_gwas_store.
 
 ### Search parameters
 
