@@ -96,6 +96,7 @@ This file allows to switch in server mode or to defined some value used by the B
   - *read_buffer_size*: max size of the csv file used by neo4j import procedure. This should be greated than the biggest S line in the GFA file.
   - *max_gwas_store*: maximum of stored results for shared region discovery.
   - *max_gwas_running_inactivity_hours*: maximum refresh time for running job before deleting them.
+  - *max_gwas_regions*: maximum of regions to visualize in shared regions discovery page. Set to 0 (or not set) for no limit.
 ### Local / server mode
 
 When using the script *launch.sh* / *launch.bat*, PanAbyss is launched in local mode with dash dev server. All the computed files will be placed into *export* directory and all management function are available.
