@@ -98,6 +98,9 @@ This file allows to switch in server mode or to defined some value used by the B
   - *max_gwas_running_inactivity_hours*: maximum refresh time for running job before deleting them.
   - *max_gwas_regions*: maximum of regions to visualize in shared regions discovery page. Set to 0 (or not set) for no limit.
 ### Local / server mode
+  - *gwas_annotations_windows_size*: set the size of windows for annotations search in shared regions discovery (default 100000).
+### Local / server mode
+  - *gwas_annotations_max_attempts*: set the number of attempts to search annotations before or after in shared regions discovery (default 5). The total size of the region is gwas_annotations_windows_size x gwas_annotations_max_attempts.
 
 When using the script *launch.sh* / *launch.bat*, PanAbyss is launched in local mode with dash dev server. All the computed files will be placed into *export* directory and all management function are available.
 
