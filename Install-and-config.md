@@ -87,7 +87,8 @@ This file allows to switch in server mode or to defined some value used by the B
   - *log_level* : *DEBUG* / *INFO* / *WARNING* / *CRTICAL*.
   - *gunicorn_log_level*: log level for gunicorn server : *debug* / *info* / *warning* / *error*.
   - *db_gfa_loading_batch_size*: when big gfa are loaded, the data will be treated in batch mode. If this value is high then the treatment will go faster but will consume more memory. Default value is 2000000.
-  - *max_nodes_to_visualize*: maximuml nodes that can be visualized in PanAbyss. Default value is 30000.
+  - *max_nodes_to_visualize*: maximumm nodes that can be visualized in PanAbyss. Default value is 10000.
+  - *max_nodes_from_db*: maximumm nodes that can be get from database in PanAbyss (for phylogenetic or sequences analyses). Default value is 50000.
   - *http_port*: neo4j http port, default is 7474. For multi instance working in parallel on the same machine it is required to attribute an unique port to each instance.
   - *bolt_port*: neo4j bolt port, default is 7687. For multi instance working in parallel on the same machine it is required to attribute an unique port to each instance.
   - *login*: neo4j login, default is *neo4j*.
