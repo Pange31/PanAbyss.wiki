@@ -102,6 +102,7 @@ This file allows to switch in server mode or to defined some value used by the B
   - *gwas_annotations_windows_size*: set the size of windows for annotations search in shared regions discovery (default 100000).
 ### Local / server mode
   - *gwas_annotations_max_attempts*: set the number of attempts to search annotations before or after in shared regions discovery (default 5). The total size of the region is gwas_annotations_windows_size x gwas_annotations_max_attempts.
+  - *gwas_max_running_jobs*: to limit the number of parallel gwas running jobs (which is resources consuming so it can be useful for server purpose) set this parameter with the max jobs desired. By default it is not limited (= 0). To deactivate this functionnality, set to -1. 
 
 When using the script *launch.sh* / *launch.bat*, PanAbyss is launched in local mode with dash dev server. All the computed files will be placed into *export* directory and all management function are available.
 
