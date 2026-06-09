@@ -120,3 +120,5 @@ To use PanAbyss in server mode, it is required to modify the configuration file 
 The generation of neo4j csv import file is the most resources consuming step. To deal with small resources configuration it is possible to launch this step on a cluster. This step will take the gfa files present in the data/gfa directory and generate the csv import files into the data/import directory. These csv files can be put in the data/import directory of the local installation and then create the database from these files.
 
 To do that, juste launch the launch.sh script with option --generate_csv_import : ```./launch.sh --generate_csv_import```
+
+In case of multiple gfa files (one file per chromosome), it is required to create a chromosomes_file.csv in the data/gfa directory with a header with in first column the gfa file name (filename) and in second column the chromosome name associated to the gfa (chromosome).
