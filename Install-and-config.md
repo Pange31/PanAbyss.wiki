@@ -114,3 +114,9 @@ To use PanAbyss in server mode, it is required to modify the configuration file 
    - Start the application without server mode if the server is not yet accessible, then switch to server mode once the data is loaded.
    - Or Set the *admin_mode* value to *true* while loading the data. In this case, you must define a login/password in the configuration file under: ```*admin_user": { "login": "password" }```. This credential will be requested when connecting to PanAbyss.
 * The level log is defined into the configuration file for PanAbyss and gunicorn. For gunicorn it is recommended to use a rotation configuration for the log.
+
+## Launch import gfa fil on a cluster
+
+The generation of neo4j csv import file is the most resources consuming step. To deal with small resources configuration it is possible to launch this step on a cluster. This step will take the gfa files present in the data/gfa directory and generate the csv import files into the data/import directory. These csv files can be put in the data/import directory of the local installation and then create the database from these files.
+
+To do that, juste launch the launch.sh script with option --generate_csv_import : ```./launch.sh --generate_csv_import```
