@@ -82,16 +82,18 @@ This page allow to explore the pangenome to find region of interest. This search
 
 ### Search parameters
 
-<img width="1370" height="568" alt="search_regions" src="https://github.com/user-attachments/assets/20ca6cb1-fccb-4aa7-ad2b-755ed1825955" />
+<img width="1068" height="700" alt="search_regions_parameters" src="https://github.com/user-attachments/assets/a7b50506-788a-416d-83cf-407ce90f20b4" />
+
 
 Here is a description of the different parameters:
 
-* **A**: Select the individuals for which you want to search shared regions. In this example we select 4 individuals that share a common phenotype.
+* **A**: Select the individuals for which you want to search shared regions. In this example we select 4 individuals that share a common phenotype and ignored (red cross) *BV_2_1* and *BV_3_1* individuals, this means that these 2 individuals can be present with the selected or not (the algorithm ignore them).
 * **B**: Minimal size of the node to detect. If a node is beyond this value it won't be detected.
 * **C**: Maximal size of the node to detect. This value is set only if it is desirable to detect SNP, in this case set 0 in A and 10 (for example) in B. The structural variations won't be detected but it will get all the small variations.
 * **D**: minimal percentage of selected haplotypes that must be present on a node to detect it. For example, if 10 haplotypes are selected, if this value is set to 90% then nodes with 9 or 10 on the 10 selected haplotypes will be detected. Is set to 100% then a node id detected only if all selected haplotypes are present.
 * **E**: tolerance perecentage. If set to 0% then a node will be detected only if only selected haplotypes are present on this node. If set to 10% and if 10 haplotypes have been selected, then a node with the selected haplotypes and maximum one non-selected haplotype will be detected.
 * **F**: maximum gap between 2 detected nodes to group them into the same region.
+* **K** : Use the cache is selected (immediate results if the query has already been treated), else this will launch the computation even if it has already been treated.
 * **G**: if the search for deletion has been checked, then the algorithm will check for nodes where all non-selected haplotypes are present but no one of the selected haplotypes. The *G* value allows to detect nodes with only a portion of the non-selected haplotypes. By setting it to 90% then nodes with 90% of non-selected haplotypes but noone of the selected haplotypes will be detected. Be careful, low values for this parameter result in much longer durations and little biological meaning.
 * **H**: limit the search to a unique chromosome.
 * **I**: reference haplotype to define coordinates and annotations in the results.
