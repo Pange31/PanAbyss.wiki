@@ -115,10 +115,25 @@ To use PanAbyss in server mode, it is required to modify the configuration file 
    - Or Set the *admin_mode* value to *true* while loading the data. In this case, you must define a login/password in the configuration file under: ```*admin_user": { "login": "password" }```. This credential will be requested when connecting to PanAbyss.
 * The level log is defined into the configuration file for PanAbyss and gunicorn. For gunicorn it is recommended to use a rotation configuration for the log.
 
-## Launch import gfa fil on a cluster
+## Launch database creation on a cluster
+The generation of the database is the most resources consuming step. To deal with small resources configuration it is possible to launch this step on a cluster. Two options are available.
+In these two modes, it is required in case of multiple gfa files (one file per chromosome) to create a chromosomes_file.csv in the data/gfa directory with a header with in first column the gfa file name (filename) and in second column the chromosome name associated to the gfa (chromosome).
+Example of chromosome_file.csv:
+```
+filename;chromosome
+chr1.gfa;1
+chr2.gfa;2
+```
 
-The generation of neo4j csv import file is the most resources consuming step. To deal with small resources configuration it is possible to launch this step on a cluster. This step will take the gfa files present in the data/gfa directory and generate the csv import files into the data/import directory. These csv files can be put in the data/import directory of the local installation and then create the database from these files.
+### Generate gfa file on a cluster
+This  option will take the gfa files present in the data/gfa directory and generate the csv import files into the data/import directory. These csv files can be put in the data/import directory of the local installation and then create the database from these files.
 
-To do that, juste launch the launch.sh script with option --generate_csv_import : ```./launch.sh --generate_csv_import```
+To do that, launch on the cluster the launch.sh script with option --generate_csv_import: ```./launch.sh --generate_csv_import```
 
-In case of multiple gfa files (one file per chromosome), it is required to create a chromosomes_file.csv in the data/gfa directory with a header with in first column the gfa file name (filename) and in second column the chromosome name associated to the gfa (chromosome).
+
+### Generate database on a cluster
+
+This option will generate the database in the /data/data directory. This directory can then be copied into a local installation. It is required then to go in the administration page and to lick on "Create indexes" button, then on "Create stats" button and finaly one more time on "Create indexes" button (it is possible to just click on "Create stats" button and then on "Create indexes button" but this will take more time).
+It is required to load the appropriate Apptainer module on the cluster via a "module load" command before executing the script (for example ```module load containers/Apptainer/1.4.1```.
+
+To create database on a cluster, launch the launch.sh script with option --create_database and the desired name for database: ```./launch.sh --create_database <database_name>```
