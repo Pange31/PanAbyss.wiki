@@ -101,19 +101,23 @@ Here is a description of the different parameters:
 
 ### Search results
 
+<img width="1884" height="906" alt="search_results" src="https://github.com/user-attachments/assets/34526933-16e3-4cbc-952f-90603afac610" />
 
-<img width="1238" height="869" alt="search_result_2" src="https://github.com/user-attachments/assets/3963b916-1c60-4f8d-b3e9-898140c0843f" />
+
 
 
 The result table shows the different found region and display there coordinates with the selected haplotype. 3 columns display annotations before, within and after the region. The size columns indicate *region size* (end of the region - start of the region), *shared size* (cumulated size oh detected nodes within the region) and *deleted nodes size*. This last size is computed as the median size of all paths found into the deleted region.
 
 This results offers the following functionalities:
+* **Switch**: allows to display manhattan plot instead of nodes size plot.
+* **Filt1**: Filter the higher p-value size plot or lower nodes size in manhattan plot. If set to 1, only the 1%of the higher / smaller value will be displayed. If set to 100% all the detected nodes will be displayed.
 * **Exp1**: export the results into a csv file.
 * **Exp2** : same functionality but with the sequences of each region.
-* **Load** : load a csv with regions. The computation can take several minutes and it can be usefull to save the results and load it later to avoid a new search.
+* **Load** : load a csv with regions. First select the csv file and then click on this button to load it. This is usefull to reload a result and to avoir computation time, but the graph won't be displayed.
 * **Sel**: by selecting a region in the first column, PanAbyss will display it.
+* **Filt2**: user can define filter operations, for example "> 10" in score column will filter all the results where score is lower than 10.
 * **Seq**: by clicking on this column the sequence will be displayed.
-* **Graph**: display the shared / detected nodes with y-axis = size of the node, x-axis mean position of the node (i.e. average of all haplotypes position existing on the node).
+* **Graph**: display the shared / detected nodes with y-axis = size of the node or -log10(p-value), x-axis mean position of the node (i.e. average of all haplotypes position existing on the node).
 
 
 
