@@ -101,7 +101,8 @@ Here is a description of the different parameters:
 
 ### Search results
 
-<img width="1884" height="906" alt="search_results" src="https://github.com/user-attachments/assets/34526933-16e3-4cbc-952f-90603afac610" />
+
+<img width="1068" height="906" alt="search_results" src="https://github.com/user-attachments/assets/f6f00617-cf7c-4ed3-8a81-c5d5b431be8d" />
 
 
 
