@@ -181,22 +181,25 @@ The phylogeny tools allows to compute and visualize proximity trees: a global tr
 
 * The global tree is computed by a random sampling of the whole graph. The selected nodes are then used to construct a matrix of absence / presence (PAV-matrix) of the node for each individual. Then a tree can be compute from this matrix by 2 methods:
   - Neighbor joining: a fast method adapted to big pangenomes, but less accurate. A distance matrix is computed from the PAV-matrix (hamming distance) and the neighbor joining algorithm is applied on it to computes the tree.
-  - RaxML-NG method: use the RaxMl-NG method on the PAV-matrix. This method give better results but is slow for big pangenome's graphs.
+  - RaxML-NG method: use the RaxMl-NG method on the PAV-matrix. This method give better results but is slow for big pangenome's graphs (when there is many haplotypes and if the pangenome is large it is not recommended to use this algorithm because it will be too slow).
 
 * The local tree are computed on the nodes currently displayed. A distance matrix is computed by applying a Jaccard index on the nodes (by taking into account the direction traversal of the nodes (direct / reverse). The neighbor joining algorithm is applied on this matrix to computes the tree.
 
-<img width="1756" height="1040" alt="Phylo" src="https://github.com/user-attachments/assets/2e538fb5-c25c-4371-a50f-e1fac9e62b4a" />
+
+<img width="1052" height="874" alt="phylo" src="https://github.com/user-attachments/assets/b41e480d-e202-46be-9361-ad8eca9b4138" />
 
 
 
-* **A**: if a reference tree exists (newick format) for this species it is possible to load it to display it.
+* **A**: if a reference tree exists (newick format) for this specie it is possible to load it to display it.
 * **B**: compute the global tree.
 * **C**: select the method to compute the tree.
 * **D**: limit the tree to a unique chromosome.
 * **E**: load the last computed global tree.
+* **E2**: export the tree in newick format in *export/phyl* directory or download it in server mode..
 * **F**: global tree display.
 * **G**: compute the local tree.
 * **H**: save the local tree in *export/phyl* directory or download it in server mode.
+* **H2**: use the size of nodes as weights to compute the local tree.
 * **I**: local tree display.
 
 
