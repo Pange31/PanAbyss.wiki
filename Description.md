@@ -169,10 +169,10 @@ The display screen offers numerous options for customizing the display:
 * **Inf**: information about the selected node / edge.
 * **Genes**: user can pick a color to color the corresponding gene annotation. In this case, only the colored genes annotations will be displayed.
 
+When *shared path* is selected the option display switch to the *shared path* visualization:
+
 <img width="840" height="238" alt="shared_path" src="https://github.com/user-attachments/assets/381452da-73be-4b76-8e78-f09df4a9f3b7" />
 
-
-When *shared path* is selected the option display switch to the *shared path* visualization:
 
 * **V**: select the haplotypes for which you want to display shared paths.
 * **W**: select the minimum percentage of selected haplotypes to be present on a node to color path. If set to 100% then only path between nodes where all the selected haplotypes are present will be colored. If set to 0% then path between nodes containing minimum one of the selected haplotype will be displayed.
