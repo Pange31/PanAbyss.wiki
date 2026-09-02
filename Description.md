@@ -166,7 +166,7 @@ The display screen offers numerous options for customizing the display:
 * **S**: options selector. When not selected, the color picker view is activate, else the shared path is activated.
 * **col**: color picker option. It allows to define one color per haplotype.
 * **Up**: after setting an option, click on this button to refresh the graph. 
-* **Inf**: information about the selected node / edge.
+* **Inf**: information about the selected node / edge. To select a node / edge just click on it, to unselect it is required to click on an empty region.
 * **Genes**: user can pick a color to color the corresponding gene annotation. In this case, only the colored genes annotations will be displayed.
 
 When *shared path* is selected the option display switch to the *shared path* visualization:
